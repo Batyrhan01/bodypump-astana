@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BodyPump: женская фитнес-студия в Астане, Жирентаева 6/1</title>
+<meta name="description" content="Женская фитнес-студия на правом берегу Астаны, напротив «Евразии-3»: силовые, пилатес, йога, стретчинг, танцы. Расписание, цены и запись на пробное в WhatsApp.">
+<meta property="og:title" content="BodyPump: женская фитнес-студия в Астане">
+<meta property="og:description" content="Силовые, пилатес, йога, стретчинг, танцы. Расписание, цены, запись на пробное.">
+<meta property="og:image" content="img/share.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;700&family=Exo+2:ital,wght@0,500;0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#15121a;--surface:#221b27;--ink:#f6edf0;--muted:#b9aab3;--line:rgba(246,237,240,.14);--accent:#ff3ea5;--bordo:#6e1f33;--powder:#f1dfdb;--wood:#b98a62;--r:16px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Arimo,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Exo 2',Arimo,sans-serif;margin:0;line-height:1.1}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.eyebrow{font:700 13px/1 'Exo 2',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+.lead{color:var(--muted);max-width:620px;margin:14px 0 0}
+section{padding:88px 0}
+h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;border-radius:999px;background:var(--accent);color:#1a0612;font:700 16px/1 'Exo 2',sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -10px var(--accent)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{box-shadow:none;border-color:var(--accent)}
+/* header */
+header{position:sticky;top:0;z-index:500;background:rgba(21,18,26,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+.logo b{font:800 22px/1 'Exo 2',sans-serif;letter-spacing:.06em}
+.logo b i{font-style:normal;color:var(--accent)}
+.logo span{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+nav{display:flex;gap:26px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+header .btn{padding:11px 20px;font-size:14px}
+/* hero */
+.hero{padding:56px 0 72px}
+.hero-g{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,66px);font-weight:800;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:18px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:34px 0 0;padding:0;list-style:none;color:var(--muted);font-size:15px}
+.facts b{color:var(--ink);font-weight:700}
+.hero-img{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 0 0 1px var(--line),0 40px 80px -30px rgba(255,62,165,.35)}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero-img figcaption{position:absolute;left:14px;bottom:14px;background:rgba(21,18,26,.78);backdrop-filter:blur(6px);padding:8px 14px;border-radius:999px;font-size:13px}
+/* coverflow */
+.cf-sec{padding:72px 0 80px;background:var(--surface);overflow:hidden}
+.cf-sec .wrap{text-align:center}
+.cf-sec .lead{margin-left:auto;margin-right:auto}
+.cf{position:relative;margin-top:24px;--cf-card:clamp(148px,22vw,260px)}
+.cf-frame{overflow:hidden;padding:40px 0;cursor:grab;touch-action:pan-y;outline:none}
+.cf-frame:active{cursor:grabbing}
+.cf-frame:focus-visible{box-shadow:inset 0 0 0 2px var(--accent)}
+.cf-track{position:relative;height:var(--cf-card);transform-style:preserve-3d;user-select:none;-webkit-user-select:none}
+.cf-card{position:absolute;left:50%;top:0;width:var(--cf-card);aspect-ratio:1;border-radius:16px;overflow:hidden;background:var(--line);box-shadow:0 18px 40px -16px rgba(0,0,0,.6);will-change:transform}
+.cf-card img{width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.cf-arrow{position:absolute;top:50%;z-index:200;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:color-mix(in srgb,var(--bg) 85%,transparent);color:var(--ink);display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px)}
+.cf-arrow svg{width:20px;height:20px}
+.cf-prev{left:8px}.cf-next{right:8px}
+.cf-cap{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 20px;min-height:236px}
+.cf-cap .sub{font-size:15px;color:var(--muted);margin:0}
+.cf-cap h3{font-size:clamp(26px,3vw,34px);line-height:1.15;margin:10px 0 0}
+.cf-cap h3 a{color:inherit;text-decoration:none;border-bottom:2px solid var(--accent)}
+.cf-cap dl{width:100%;max-width:320px;margin:26px 0 0;font-size:15px}
+.cf-cap dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.cf-cap dt{color:var(--muted)}
+.cf-cap dd{margin:0;font-weight:700}
+.cf-cap .note{font-size:13px;color:var(--muted);margin:12px 0 0}
+.cf-cap.swap .sub,.cf-cap.swap h3{animation:cf-fade .35s ease}
+@keyframes cf-fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.cf-dots{display:flex;justify-content:center;gap:8px;margin-top:6px}
+.cf-dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:var(--ink);opacity:.25;cursor:pointer}
+.cf-dots button[aria-current="true"]{opacity:1;background:var(--accent)}
+.cf-dots button::after{content:"";display:block;margin:-10px}
+@media (max-width:600px){.cf{--cf-card:56vw}}
+/* schedule */
+.sch-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:end}
+.next{margin-top:30px;padding:20px 24px;border-radius:var(--r);background:linear-gradient(120deg,var(--bordo),#3a1426);display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
+.next small{display:block;color:#e8c9d2;font-size:13px;margin-bottom:4px}
+.next strong{font:700 22px/1.2 'Exo 2',sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{border:1px solid var(--line);background:transparent;color:var(--ink);padding:9px 16px;border-radius:999px;font:500 14px/1 Arimo,sans-serif;cursor:pointer}
+.chip[aria-pressed="true"],.chip[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip .t{font-size:10px;color:var(--accent);margin-left:4px;font-weight:700;letter-spacing:.06em}
+.chip[aria-selected="true"] .t{color:#c01a72}
+.days{margin-top:22px}
+.list{margin:22px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.list li{display:grid;grid-template-columns:84px 1fr auto;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.list .tm{font:800 24px/1 'Exo 2',sans-serif}
+.list .tm.past{color:var(--muted);opacity:.6}
+.list .nm{font-weight:700;font-size:18px}
+.list .who{color:var(--muted);font-size:14px;margin-top:2px}
+.list .hall{display:inline-block;font-size:12px;color:var(--accent);margin-left:8px}
+.list a.go{font:700 14px/1 'Exo 2',sans-serif;text-decoration:none;color:var(--ink);border:1px solid var(--line);padding:10px 16px;border-radius:999px;white-space:nowrap}
+.list a.go:hover{border-color:var(--accent);color:var(--accent)}
+.empty{padding:28px 0;color:var(--muted)}
+.src{font-size:13px;color:var(--muted);margin-top:18px}
+/* prices */
+.pr{background:var(--surface)}
+.pr-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:40px;align-items:start}
+.pl{margin:0;padding:0;list-style:none}
+.pl li{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.pl li span{font-size:18px}
+.pl li small{display:block;color:var(--muted);font-size:13px}
+.pl li b{font:800 26px/1 'Exo 2',sans-serif;white-space:nowrap}
+.rules{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.rules h3{font-size:22px;margin-bottom:14px}
+.rules ul{margin:0;padding-left:20px;color:var(--muted)}
+.rules li{margin:10px 0}
+.rules li strong{color:var(--ink)}
+/* team */
+.tr{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:36px}
+.tr div{border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.tr b{font:700 20px/1.1 'Exo 2',sans-serif;display:block}
+.tr span{color:var(--muted);font-size:14px}
+.note-sm{color:var(--muted);font-size:14px;margin-top:20px;max-width:700px}
+/* reviews */
+.rv{background:var(--surface)}
+.rv-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:36px}
+.rv blockquote{margin:0;padding:24px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}
+.rv blockquote p{margin:0 0 16px}
+.rv cite{font-style:normal;font-size:13px;color:var(--muted)}
+/* second hall */
+.h2g{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;border:1px solid var(--line);border-radius:24px;padding:40px;background:linear-gradient(140deg,#2a1330,var(--bg))}
+.h2g p{color:var(--muted);margin:14px 0 0}
+.h2g ul{margin:18px 0 26px;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.h2g li{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px}
+/* visit */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.vs img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.vs dl{margin:26px 0 30px}
+.vs dl div{display:grid;grid-template-columns:130px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.vs dt{color:var(--muted)}
+.vs dd{margin:0}
+footer{padding:36px 0 110px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+.ft a{margin-left:18px}
+.ft a:first-child{margin-left:0}
+/* mobile bar */
+.bar{display:none}
+@media (max-width:860px){
+  nav{display:none}
+  .hero-g,.pr-g,.h2g,.vs{grid-template-columns:1fr}
+  .hero-img{aspect-ratio:4/3}
+  section{padding:64px 0}
+  .h2g{padding:28px}
+  .bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:600;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(21,18,26,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .bar .btn{padding:14px 10px;font-size:15px}
+  header .btn{display:none}
+}
+@media (max-width:480px){
+  .wrap{padding:0 18px}
+  .list li{grid-template-columns:62px 1fr;row-gap:10px}
+  .list li a.go{grid-column:2;justify-self:start}
+  .list .tm{font-size:21px}
+  .vs dl div{grid-template-columns:100px 1fr}
+  .pl li b{font-size:22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="BodyPump, на главную"><b>BODY<i>PUMP</i></b><span>women's fitness club</span></a>
+    <nav>
+      <a href="#zaly">Залы</a>
+      <a href="#raspisanie">Расписание</a>
+      <a href="#ceny">Цены</a>
+      <a href="#visit">Как найти</a>
+    </nav>
+    <a class="btn wa" data-t="Здравствуйте! Хочу записаться на пробное занятие в BodyPump." href="#" target="_blank" rel="noopener">Записаться</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-g">
+    <div>
+      <p class="eyebrow">Астана, правый берег</p>
+      <h1>Женская фитнес-студия напротив «Евразии-3»: <em>силовые, пилатес, йога, стретчинг, танцы</em></h1>
+      <p class="lead">Занимаются только девушки. Группы по расписанию, пробное занятие 4 500 ₸.</p>
+      <div class="hero-btns">
+        <a class="btn wa" data-t="Здравствуйте! Хочу записаться на пробное занятие в BodyPump." href="#" target="_blank" rel="noopener">Записаться на пробное</a>
+        <a class="btn ghost" href="#raspisanie">Смотреть расписание</a>
+      </div>
+      <ul class="facts">
+        <li><b>Жирентаева 6/1</b>, 3 этаж, офис 305</li>
+        <li><b>Ежедневно 9:00–20:00</b>, по записи</li>
+      </ul>
+    </div>
+    <figure class="hero-img" style="margin:0">
+      <img src="img/hero.webp" width="1000" height="1250" alt="Зал с деревянным полом, бордовыми шторами и неоновой надписью на стене" fetchpriority="high">
+      <figcaption>Основной зал на Жирентаева 6/1</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cf-sec" id="zaly">
+  <div class="wrap">
+    <p class="eyebrow">Зал</p>
+    <h2>Как выглядит студия</h2>
+    <p class="lead">Листайте фото. Подсветка в зале розовая, шторы бордовые, на полу дерево.</p>
+  </div>
+  <div class="cf" role="region" aria-roledescription="карусель" aria-label="Фото зала">
+    <div class="cf-frame" tabindex="0"><div class="cf-track"></div></div>
+    <button class="cf-arrow cf-prev" type="button" aria-label="Предыдущее фото"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
+    <button class="cf-arrow cf-next" type="button" aria-label="Следующее фото"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button>
+  </div>
+  <div class="cf-cap" aria-live="polite">
+    <p class="sub"></p>
+    <h3><a href="#" target="_blank" rel="noopener"></a></h3>
+    <dl></dl>
+    <p class="note">Цены из сторис студии от 13.11.2026</p>
+  </div>
+  <div class="cf-dots"></div>
+</section>
+
+<section id="raspisanie">
+  <div class="wrap">
+    <div class="sch-top">
+      <div>
+        <p class="eyebrow">Расписание</p>
+        <h2>Что и когда на этой неделе</h2>
+        <p class="lead">Выберите день и направление. Нажмите «Записаться», и в WhatsApp появится готовое сообщение с занятием.</p>
+      </div>
+    </div>
+    <div class="next" id="next" hidden></div>
+    <div class="chips days" id="days" role="tablist" aria-label="День недели"></div>
+    <div class="chips" id="dirs" aria-label="Направление"></div>
+    <ul class="list" id="list"></ul>
+    <p class="src">Расписание из сторис студии от 26.11.2026. Свободные места и зал, в котором идёт занятие, уточняйте в WhatsApp: латина и хай-хилс проходят на Нажимеденова 34/1.</p>
+  </div>
+</section>
+
+<section class="pr" id="ceny">
+  <div class="wrap">
+    <p class="eyebrow">Цены</p>
+    <h2>Пробное, разовое, абонемент</h2>
+    <p class="lead">Цены ноября 2026 из сторис студии.</p>
+    <div class="pr-g">
+      <ul class="pl">
+        <li><span>Пробное занятие</span><b>4 500 ₸</b></li>
+        <li><span>Разовое занятие</span><b>5 000 ₸</b></li>
+        <li><span>Абонемент <small>8 тренировок</small></span><b>30 000 ₸</b></li>
+        <li><span>Абонемент <small>12 тренировок</small></span><b>35 000 ₸</b></li>
+      </ul>
+      <div class="rules">
+        <h3>Как работает абонемент</h3>
+        <ul>
+          <li><strong>Место в группе закрепляется за вами.</strong> Вы платите за выбранный абонемент и своё место.</li>
+          <li><strong>Деньги не возвращаются</strong> после активации, даже если вы ушли в отпуск или на работу.</li>
+          <li><strong>Если что-то случилось,</strong> абонемент можно перенести на месяц или передать место другому человеку.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="src">По правилам из сторис студии от 20.06.2026. Берите с собой кроссовки, удобную одежду и бутылку воды.</p>
+  </div>
+</section>
+
+<section id="trenery">
+  <div class="wrap">
+    <p class="eyebrow">Тренеры</p>
+    <h2>Кто ведёт занятия</h2>
+    <div class="tr">
+      <div><b>Катрин</b><span>Fitness mix, Functional training</span></div>
+      <div><b>Айгерим</b><span>Силовые</span></div>
+      <div><b>Елена</b><span>Пилатес, здоровая спина</span></div>
+      <div><b>Даяна</b><span>Силовые</span></div>
+      <div><b>Майя</b><span>Силовые, стретчинг</span></div>
+      <div><b>Светлана</b><span>Хатха-йога</span></div>
+      <div><b>Алёна</b><span>Latina dance</span></div>
+      <div><b>Лейла</b><span>High heels, стретчинг</span></div>
+    </div>
+    <p class="note-sm">Имена из расписания студии. Также в отзывах упоминают тренеров Нургуль и Айдану (силовые и питание).</p>
+  </div>
+</section>
+
+<section class="rv" id="otzyvy">
+  <div class="wrap">
+    <p class="eyebrow">Отзывы</p>
+    <h2>Что пишут в 2ГИС</h2>
+    <div class="rv-g">
+      <blockquote><p>Пришла случайно, теперь возвращается. Нравится атмосфера и розовая подсветка, отдельно хвалит тренера Нургуль.</p><cite>Фариза Назибекова, 7 ноября 2026</cite></blockquote>
+      <blockquote><p>Пришла новичком. Тренер Нургуль поддерживает и делает упор на проблемные зоны.</p><cite>Elle M, 20 ноября 2026</cite></blockquote>
+      <blockquote><p>Ей нравится, что в зале только девушки. Дают готовое меню и регулярно делают замеры.</p><cite>Aidana M, 24 апреля 2026</cite></blockquote>
+      <blockquote><p>Есть душевая, а Айгерим подбирает упражнения под каждую.</p><cite>Kusainova Dinara, 10 апреля 2026</cite></blockquote>
+      <blockquote><p>Ходит с декабря. Тренер следит за техникой, а тренировки проходят быстро.</p><cite>Алтынай Есенова, 22 апреля 2026</cite></blockquote>
+    </div>
+    <p class="src">Отзывы пересказаны. Оценка студии в 2ГИС: 5 из 5, 94 оценки.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="h2g">
+      <div>
+        <p class="eyebrow">Второй зал</p>
+        <h2>Нажимеденова 34/1</h2>
+        <p>С ноября 2026 у студии есть второй зал. Там идут латина и хай-хилс, есть силовые, йога и стретчинг.</p>
+        <ul><li>Latina dance, вт и чт 18:00</li><li>High heels, сб и вс</li><li>Ежедневно 7:00–22:00 по 2ГИС</li></ul>
+        <a class="btn wa" data-n="77000230455" data-t="Здравствуйте! Хочу записаться на занятие в BodyPump, зал на Нажимеденова 34/1." href="#" target="_blank" rel="noopener">Написать во второй зал</a>
+      </div>
+      <p style="margin:0;font-size:15px">Instagram второго зала: <a href="https://www.instagram.com/body.pump2.0/" target="_blank" rel="noopener">@body.pump2.0</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap vs">
+    <div>
+      <p class="eyebrow">Как найти</p>
+      <h2>Жирентаева 6/1</h2>
+      <dl>
+        <div><dt>Адрес</dt><dd>Астана, улица Жанайдара Жирентаева, 6/1, 3 этаж, офис 305</dd></div>
+        <div><dt>Ориентир</dt><dd>Напротив ТЦ «Евразия-3», правый берег</dd></div>
+        <div><dt>Часы</dt><dd>Ежедневно 9:00–20:00, по предварительной записи</dd></div>
+        <div><dt>Парковка</dt><dd>12 мест рядом (по 2ГИС)</dd></div>
+        <div><dt>Оплата</dt><dd>Наличные и QR</dd></div>
+      </dl>
+      <a class="btn wa" data-t="Здравствуйте! Хочу записаться на пробное занятие в BodyPump." href="#" target="_blank" rel="noopener">Записаться в WhatsApp</a>
+    </div>
+    <img src="img/door.webp" width="900" height="1200" loading="lazy" alt="Коридор у входа в зал, коричневая дверь и шкафчики">
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap ft">
+    <span>BodyPump, женская фитнес-студия, Астана</span>
+    <span><a href="https://www.instagram.com/bodypump_kz/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@bodypump_kz" target="_blank" rel="noopener">Threads</a><a href="https://2gis.kz/astana/firm/70000001082596654" target="_blank" rel="noopener">2ГИС</a></span>
+  </div>
+</footer>
+
+<div class="bar">
+  <a class="btn ghost" href="#raspisanie">Расписание</a>
+  <a class="btn wa" data-t="Здравствуйте! Хочу записаться на пробное занятие в BodyPump." href="#" target="_blank" rel="noopener">Записаться</a>
+</div>
+
+<script>
+(function(){
+  var NUM='77785557226';
+  function wa(text,num){return 'https://wa.me/'+(num||NUM)+'?text='+encodeURIComponent(text);}
+  document.querySelectorAll('a.wa').forEach(function(a){a.href=wa(a.dataset.t,a.dataset.n);});
+
+  // расписание из сторис 26.11.2026
+  var DAYS=['Пн','Вт','Ср','Чт','Пт','Сб','Вс'];
+  var FULL=['понедельник','вторник','среду','четверг','пятницу','субботу','воскресенье'];
+  var MWF=[['10:00','Fitness mix','Катрин','Functional'],['14:00','Силовые','Айгерим','Силовые'],['17:00','Здоровая спина','Елена','Пилатес'],['18:00','Пилатес','Елена','Пилатес'],['19:00','Functional training','Катрин','Functional'],['20:00','Functional training','Катрин','Functional']];
+  var TT=[['09:00','Силовые','Даяна','Силовые'],['10:00','Силовые','Даяна','Силовые'],['12:00','Хатха-йога','Светлана','Йога'],['18:00','Latina dance','Алёна','Танцы','Нажимеденова 34/1'],['19:00','Силовые','Майя','Силовые'],['20:00','Стретчинг','Майя','Стретчинг']];
+  var SAT=[['09:00','Силовые','Даяна','Силовые'],['10:00','Силовые','Даяна','Силовые'],['13:00','High heels dance','Лейла','Танцы','Нажимеденова 34/1'],['14:00','Стретчинг','Лейла','Стретчинг'],['18:00','High heels dance','Лейла','Танцы','Нажимеденова 34/1'],['19:00','Стретчинг','Лейла','Стретчинг']];
+  var SUN=[['13:00','High heels dance','Лейла','Танцы','Нажимеденова 34/1'],['14:00','Стретчинг','Лейла','Стретчинг'],['18:00','High heels dance','Лейла','Танцы','Нажимеденова 34/1'],['19:00','Стретчинг','Лейла','Стретчинг']];
+  var WEEK=[MWF,TT,MWF,TT,MWF,SAT,SUN];
+  var DIRS=['Все','Силовые','Functional','Пилатес','Йога','Стретчинг','Танцы'];
+
+  function nowAst(){
+    var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Almaty',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()),o={};
+    p.forEach(function(x){o[x.type]=x.value;});
+    var wd={Mon:0,Tue:1,Wed:2,Thu:3,Fri:4,Sat:5,Sun:6}[o.weekday];
+    return {d:wd,m:(+o.hour%24)*60+(+o.minute)};
+  }
+  function mins(t){var a=t.split(':');return +a[0]*60+ +a[1];}
+  var now=nowAst(), day=now.d, dir='Все';
+  var daysEl=document.getElementById('days'), dirsEl=document.getElementById('dirs'), listEl=document.getElementById('list'), nextEl=document.getElementById('next');
+
+  DAYS.forEach(function(n,i){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('role','tab');
+    b.innerHTML=n+(i===now.d?'<span class="t">СЕГОДНЯ</span>':'');
+    b.addEventListener('click',function(){day=i;render();});
+    daysEl.appendChild(b);
+  });
+  DIRS.forEach(function(n){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=n;
+    b.addEventListener('click',function(){dir=n;render();});
+    dirsEl.appendChild(b);
+  });
+  function msg(i,c){return 'Здравствуйте! Хочу записаться в BodyPump на занятие: '+c[1]+', '+FULL[i]+' в '+c[0]+'. Есть ли места?';}
+  function render(){
+    [].forEach.call(daysEl.children,function(b,i){b.setAttribute('aria-selected',i===day?'true':'false');});
+    [].forEach.call(dirsEl.children,function(b,i){b.setAttribute('aria-pressed',DIRS[i]===dir?'true':'false');});
+    var rows=WEEK[day].filter(function(c){return dir==='Все'||c[3]===dir;});
+    listEl.innerHTML='';
+    if(!rows.length){listEl.innerHTML='<li class="empty" style="display:block">В этот день такого направления нет. Выберите другой день.</li>';return;}
+    rows.forEach(function(c){
+      var past=day===now.d&&mins(c[0])<now.m;
+      var li=document.createElement('li');
+      li.innerHTML='<span class="tm'+(past?' past':'')+'">'+c[0]+'</span><div><div class="nm">'+c[1]+(c[4]?'<span class="hall">'+c[4]+'</span>':'')+'</div><div class="who">'+c[2]+'</div></div><a class="go" target="_blank" rel="noopener" href="'+wa(msg(day,c),c[4]?'77000230455':null)+'">Записаться</a>';
+      listEl.appendChild(li);
+    });
+  }
+  // ближайшее занятие
+  (function(){
+    for(var k=0;k<8;k++){
+      var d=(now.d+k)%7,rows=WEEK[d];
+      for(var j=0;j<rows.length;j++){
+        var c=rows[j];
+        if(k===0&&mins(c[0])<=now.m)continue;
+        var label=k===0?'сегодня':k===1?'завтра':({0:'в понедельник',1:'во вторник',2:'в среду',3:'в четверг',4:'в пятницу',5:'в субботу',6:'в воскресенье'})[d];
+        nextEl.innerHTML='<div><small>Ближайшее занятие</small><strong>'+label+' в '+c[0]+', '+c[1]+', '+c[2]+'</strong></div><a class="btn wa" target="_blank" rel="noopener" href="'+wa(msg(d,c),c[4]?'77000230455':null)+'">Записаться</a>';
+        nextEl.hidden=false;return;
+      }
+    }
+  })();
+  render();
+
+  // карусель
+  var HALL={title:'Записаться на пробное',href:wa('Здравствуйте! Хочу записаться на пробное занятие в BodyPump, зал на Жирентаева 6/1.'),meta:[['Зал','Жирентаева 6/1'],['Пробное','4 500 ₸'],['Запись','WhatsApp']]};
+  var SLIDES=[
+    {src:'img/cf/g3.webp',alt:'Пустой зал с зеркалами, деревянным полом и бордовыми шторами',sub:'Зал с зеркалами и деревянным полом',h:HALL},
+    {src:'img/cf/g7.webp',alt:'Стойка гантелей и коврики в розовой подсветке',sub:'Гантели и коврики в розовой подсветке',h:HALL},
+    {src:'img/cf/g12.webp',alt:'Неоновая надпись на стене зала',sub:'Неоновая надпись у окон',h:HALL},
+    {src:'img/cf/g4.webp',alt:'Стойка с цветными гантелями у бордовой шторы',sub:'Гантели у бордовой шторы',h:HALL},
+    {src:'img/cf/g8.webp',alt:'Настенная стойка с грифами',sub:'Грифы на стене',h:HALL},
+    {src:'img/cf/g6.webp',alt:'Деревянные шкафчики и фитболы',sub:'Шкафчики для вещей',h:HALL},
+    {src:'img/cf/g5.webp',alt:'Вешалка с розовыми плечиками и зеркало',sub:'Вешалки у зеркала',h:HALL}
+  ];
+  var ROTATE=44,DEPTH=0.6,PERSPECTIVE=3,FALLOFF=0.56,FADE=0.1,GAP=0.05,LOOP=true;
+  var count=SLIDES.length;
+  var root=document.querySelector('.cf'),frame=root.querySelector('.cf-frame'),track=root.querySelector('.cf-track');
+  var cap=document.querySelector('.cf-cap'),sub=cap.querySelector('.sub'),ttl=cap.querySelector('h3 a'),dl=cap.querySelector('dl');
+  var dotsBox=document.querySelector('.cf-dots');
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cards=[],dots=[];
+  SLIDES.forEach(function(s,i){
+    var c=document.createElement('div');
+    c.className='cf-card';c.setAttribute('role','group');c.setAttribute('aria-roledescription','слайд');c.setAttribute('aria-label',(i+1)+' из '+count);
+    var img=new Image();img.src=s.src;img.alt=s.alt;img.draggable=false;img.width=560;img.height=560;
+    if(i>2&&i<count-2)img.loading='lazy';
+    c.appendChild(img);track.appendChild(c);cards.push(c);
+    var d=document.createElement('button');d.type='button';d.setAttribute('aria-label','Фото '+(i+1));
+    d.addEventListener('click',function(){goTo(i);});dotsBox.appendChild(d);dots.push(d);
+  });
+  var pos=0,target=0,width=0,raf=null,drag=null,selected=-1;
+  function indexAt(p){return((Math.round(p)%count)+count)%count;}
+  function paint(){
+    if(!width)return;
+    var pitch=width*(1+GAP);
+    cards.forEach(function(card,index){
+      var offset=index-pos;
+      if(LOOP){offset=((offset%count)+count)%count;if(offset>count/2)offset-=count;}
+      var dist=Math.abs(offset),ramp=Math.pow(dist,FALLOFF);
+      var tilt=Math.min(ROTATE*ramp,82)*Math.sign(offset);
+      card.style.transform='translateX(calc(-50% + '+(offset*pitch)+'px)) translateZ('+(-DEPTH*width*ramp)+'px) rotateY('+(-tilt)+'deg)';
+      var edge=LOOP?Math.min(1,Math.max(0,count/2-dist)):1;
+      card.style.opacity=String(Math.max(0,1-FADE*dist)*edge);
+      card.style.zIndex=String(100-Math.round(dist));
+    });
+  }
+  function select(i){
+    if(i===selected)return;
+    selected=i;var s=SLIDES[i];
+    sub.textContent=s.sub;ttl.textContent=s.h.title;ttl.href=s.h.href;
+    dl.innerHTML=s.h.meta.map(function(r){return'<div><dt>'+r[0]+'</dt><dd>'+r[1]+'</dd></div>';}).join('');
+    cap.classList.remove('swap');void cap.offsetWidth;cap.classList.add('swap');
+    dots.forEach(function(d,k){d.setAttribute('aria-current',k===i?'true':'false');});
+  }
+  function settle(t){
+    if(raf!==null)cancelAnimationFrame(raf);
+    target=t;select(indexAt(t));
+    if(reduce){pos=t;paint();raf=null;return;}
+    var step=function(){
+      var rem=target-pos;
+      if(Math.abs(rem)<0.0004){pos=target;paint();raf=null;return;}
+      pos+=rem*0.16;paint();raf=requestAnimationFrame(step);
+    };
+    raf=requestAnimationFrame(step);
+  }
+  function clamp(p){return LOOP?p:Math.max(0,Math.min(count-1,p));}
+  function goTo(i){settle(clamp(LOOP?i+Math.round((target-i)/count)*count:i));}
+  function nudge(by){settle(clamp(Math.round(target)+by));}
+  frame.addEventListener('pointerdown',function(e){
+    if(raf!==null){cancelAnimationFrame(raf);raf=null;}
+    frame.setPointerCapture(e.pointerId);target=pos;
+    drag={id:e.pointerId,x:e.clientX,pos:pos,v:0,t:performance.now()};
+  });
+  frame.addEventListener('pointermove',function(e){
+    if(!drag||drag.id!==e.pointerId)return;
+    var pitch=width*(1+GAP);if(!pitch)return;
+    var now=performance.now(),prev=pos;
+    pos=clamp(drag.pos-(e.clientX-drag.x)/pitch);
+    drag.v=((pos-prev)/Math.max(now-drag.t,1))*1000;drag.t=now;
+    select(indexAt(pos));paint();
+  });
+  function endDrag(e){
+    if(!drag||drag.id!==e.pointerId)return;
+    var v=drag.v;drag=null;
+    settle(clamp(Math.round(pos+Math.max(-2,Math.min(2,v*0.18)))));
+  }
+  frame.addEventListener('pointerup',endDrag);
+  frame.addEventListener('pointercancel',endDrag);
+  frame.addEventListener('keydown',function(e){
+    if(e.key==='ArrowLeft'){e.preventDefault();nudge(-1);}
+    else if(e.key==='ArrowRight'){e.preventDefault();nudge(1);}
+  });
+  root.querySelector('.cf-prev').addEventListener('click',function(){nudge(-1);});
+  root.querySelector('.cf-next').addEventListener('click',function(){nudge(1);});
+  function measure(){width=cards[0].offsetWidth;frame.style.perspective=(width*PERSPECTIVE)+'px';paint();}
+  new ResizeObserver(measure).observe(frame);
+  measure();select(0);
+})();
+</script>
+</body>
+</html>
